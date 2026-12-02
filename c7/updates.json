@@ -1,0 +1,17 @@
+﻿{
+    "addons":  {
+                   "certidoes-trt23@trt23.jus.br":  {
+                                                        "updates":  [
+                                                                        {
+                                                                            "applications":  {
+                                                                                                 "gecko":  {
+                                                                                                               "strict_min_version":  "140.0"
+                                                                                                           }
+                                                                                             },
+                                                                            "version":  "0.2.0",
+                                                                            "update_link":  "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/c7/c7-0.2.0.xpi"
+                                                                        }
+                                                                    ]
+                                                    }
+               }
+}
