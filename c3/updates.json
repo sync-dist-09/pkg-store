@@ -1,0 +1,17 @@
+{
+  "addons": {
+    "calculadora-trabalhista@trt23.local": {
+      "updates": [
+        {
+          "version": "2.1.0",
+          "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/c3/c3-2.1.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "109.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
