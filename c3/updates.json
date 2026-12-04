@@ -37,6 +37,10 @@
                                                                                                                       "strict_min_version":  "109.0"
                                                                                                                   }
                                                                                                     }
+                                                                               },
+                                                                               {
+                                                                                   "version":  "2.2.0",
+                                                                                   "update_link":  "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/c3/c3-2.2.0.xpi"
                                                                                }
                                                                            ]
                                                            }
