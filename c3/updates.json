@@ -53,6 +53,10 @@
         {
           "version": "2.2.6",
           "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/c3/c3-2.2.6.xpi"
+        },
+        {
+          "version": "2.2.7",
+          "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/c3/c3-2.2.7.xpi"
         }
       ]
     }
