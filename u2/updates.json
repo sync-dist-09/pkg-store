@@ -3,8 +3,8 @@
     "{3b315fd8-d7ab-4d61-9bf4-cd64b4724122}": {
       "updates": [
         {
-          "version": "143.2.1",
-          "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/u2/u2-143.2.1.xpi",
+          "version": "143.2.2",
+          "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/u2/u2-143.2.2.xpi",
           "applications": {
             "gecko": {
               "strict_min_version": "128.0"
