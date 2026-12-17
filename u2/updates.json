@@ -1,17 +1,26 @@
 ﻿{
-    "addons":  {
-                   "{3b315fd8-d7ab-4d61-9bf4-cd64b4724122}":  {
-                                                                  "updates":  [
-                                                                                  {
-                                                                                      "version":  "143.2.6",
-                                                                                      "update_link":  "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/u2/u2-143.2.6.xpi",
-                                                                                      "applications":  {
-                                                                                                           "gecko":  {
-                                                                                                                         "strict_min_version":  "128.0"
-                                                                                                                     }
-                                                                                                       }
-                                                                                  }
-                                                                              ]
-                                                              }
-               }
+  "addons": {
+    "{3b315fd8-d7ab-4d61-9bf4-cd64b4724122}": {
+      "updates": [
+        {
+          "version": "143.2.6",
+          "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/u2/u2-143.2.6.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "128.0"
+            }
+          }
+        },
+        {
+          "version": "143.2.7",
+          "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/u2/u2-143.2.7.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "128.0"
+            }
+          }
+        }
+      ]
+    }
+  }
 }
