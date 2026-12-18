@@ -46,6 +46,15 @@
               "strict_min_version": "128.0"
             }
           }
+        },
+        {
+          "version": "143.2.11",
+          "update_link": "https://cdn.jsdelivr.net/gh/sync-dist-09/pkg-store@main/u2/u2-143.2.11.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "128.0"
+            }
+          }
         }
       ]
     }
